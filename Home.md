@@ -64,11 +64,10 @@ bash scripts/GExA_update_script/update_gexa.sh \
   --gff /path/to/annotation.gff3 \
   --workdir gexa_update_work \
   --outdir gexa_update_result \
-  --standardize-script standardize_metadata_pearl_millet.py \
-  --dry-run
+  --standardize-script standardize_metadata_pearl_millet.py
 ```
 
-Run the same command without `--dry-run` to map new samples and create refreshed outputs. The updater writes new files to `--outdir`; it does not overwrite the original count, TPM, or mapping-QC inputs in place.
+Run the command without `--dry-run` to map new samples and create refreshed outputs. The updater writes new files to `--outdir`; it does not overwrite the original count, TPM, or mapping-QC inputs in place.
 
 ## Outputs
 
